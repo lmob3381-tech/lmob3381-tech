@@ -51,7 +51,7 @@ kebutuhan harian.
 ## 🧰 Yang lagi gue ulik
 
 - **Embedded** — ESP32, Wi-Fi/BLE tooling, OLED + joystick UI, firmware yang enak dipakai.
-- **AI experiments** — nyoba model & workflow AI buat bantu build proyek nyata.
+- **AI experiments** — nyoba model AI buat bantu build proyek nyata.
 - **Bots & automation** — WhatsApp bot dan script kecil yang ngirit waktu.
 - **Video & media** — Remotion dan eksperimen video programatis.
 
