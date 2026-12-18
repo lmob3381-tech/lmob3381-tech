@@ -14,8 +14,7 @@
   <img alt="ESP32" src="https://img.shields.io/badge/ESP32-embedded-22c55e?style=flat-square&logo=espressif&logoColor=white">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-Arduino-14532d?style=flat-square&logo=cplusplus&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-Node.js-166534?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-automation-15803d?style=flat-square&logo=python&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-052e16?style=flat-square&logo=githubactions&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-scripts-15803d?style=flat-square&logo=python&logoColor=white">
 </p>
 
 ---
@@ -36,10 +35,9 @@ penuh dari **Web UI** — tanpa kabel nempel terus.
 
 ### ⚙️ [Ilmiscrape](https://github.com/lmob3381-tech/Ilmiscrape)
 
-Playground automation + **heavy-run di GitHub Actions**: proyek berat
-(render / build / compile) dibungkus ZIP dengan satu entrypoint `.sh`, dijalankan
-di Actions, hasilnya diambil sebagai artifact. Di dalamnya juga ada base bot
-WhatsApp sederhana berbasis Baileys (`.ping`, `.menu`, `.echo`).
+Eksperimen **media downloader / streamer API** dan base bot WhatsApp sederhana
+berbasis Baileys (`.ping`, `.menu`, `.echo`), plus script-script kecil buat
+kebutuhan harian.
 
 ### 🎬 Juga lagi dibangun
 
@@ -54,12 +52,12 @@ WhatsApp sederhana berbasis Baileys (`.ping`, `.menu`, `.echo`).
 
 - **Embedded** — ESP32, Wi-Fi/BLE tooling, OLED + joystick UI, firmware yang enak dipakai.
 - **AI experiments** — nyoba model & workflow AI buat bantu build proyek nyata.
-- **Bots & automation** — WhatsApp bot, GitHub Actions, script kecil yang ngirit waktu.
-- **Video & media** — Remotion dan render otomatis.
+- **Bots & automation** — WhatsApp bot dan script kecil yang ngirit waktu.
+- **Video & media** — Remotion dan eksperimen video programatis.
 
 ## 📌 Prinsip build
 
-> Satu run yang disiapkan teliti lebih baik daripada sepuluh run trial-and-error.
+> Persiapan yang teliti lebih baik daripada trial-and-error berkali-kali.
 
 - Hasil harus siap dites, bukan cuma “compile sukses”.
 - Dokumentasi jujur: yang belum dites di hardware, ditulis belum.
